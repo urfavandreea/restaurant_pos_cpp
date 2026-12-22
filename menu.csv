@@ -1,0 +1,8 @@
+id,name,category,price_cents,available
+1,Bruschetta,starter,1800,true
+2,Pizza Margherita,main,3200,true
+3,Tiramisu,dessert,2200,true
+4,Coca Cola,drink,900,true
+5,Pizza Peperoni,main,3200,false
+6,Pepsi,drink,900,false
+7,Masline Pane, starter,1600,true //aici am lasat un spatiu intentionat sa facem trim apoi 
