@@ -1,0 +1,11 @@
+list-menu
+open-table 1
+list-tables
+add-item 1 1 2
+add-item 1 2 1 Fara masline
+add-item 1 4 2 Fara gheata
+show-table 1
+send-order 1
+print-receipt 1 card
+close-table 1
+exit
